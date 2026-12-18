@@ -89,7 +89,7 @@ export function cell(el) {
     // move for 1.4 s, rest for 0.5 s; rest longer on the worst pose
     const beat = [1.9, 1.9, 3.4, 1.9, 1.9, 1.9], total = beat.reduce((a, b) => a + b);
     let u = clock % total, i = 0;
-    while (u > beat[i]) u -= beat[i++];
+    while (i < beat.length - 1 && u > beat[i]) u -= beat[i++];
     const a = path[(i + path.length - 1) % path.length], b = path[i], k = ease(Math.min(1, u / 1.4));
     pose(a.map((v, n) => v + (b[n] - v) * k));
   };

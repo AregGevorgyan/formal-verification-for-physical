@@ -38,7 +38,8 @@ export function stage(el, { eye, target, fov = 30 }) {
   let on = false, last = 0, t = 0;
   function frame(now) {
     if (!on) return;
-    const dt = Math.min((now - last) / 1000, 0.05);
+    // A frame can be stamped slightly before the scroll event that started it.
+    const dt = Math.min(Math.max(now - last, 0) / 1000, 0.05);
     last = now;
     t += dt;
     api.tick(t, dt);
