@@ -11,6 +11,11 @@ import Certificates.Disk188
 import Certificates.Disk190
 import Certificates.Disk192
 import Certificates.Disk194
+import Certificates.Cell57
+import Certificates.Cell58
+import Certificates.Cell59
+import Certificates.Cell60
+import Certificates.Cell61
 import Certificates.Lander16
 import Certificates.Lander17
 import Certificates.Lander18

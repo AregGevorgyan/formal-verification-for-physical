@@ -10,6 +10,7 @@ import alkahest
 import cell
 import disk
 import lander
+import listings
 from common import SAMPLES
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -46,6 +47,11 @@ def main():
             print(name, d, r["verdict"], f"{r['ms']:.0f} ms", "nominal", r["nominal"]["pass"],
                   "sample failures", r["samples"]["failures"], flush=True)
         data[name] = rows
+    shown = listings.run_all(data)   # after the timed runs, so it cannot disturb them
+    (ROOT / "site" / "src").mkdir(parents=True, exist_ok=True)
+    (ROOT / "site" / "src" / "listings.json").write_text(json.dumps(shown, indent=1))
+    for r in data["lander"]:
+        r.pop("P", None)
     (ROOT / "lean" / "Certificates.lean").write_text("".join(f"import Certificates.{m}\n" for m in modules))
     out = ROOT / "site" / "src" / "data.json"
     out.parent.mkdir(parents=True, exist_ok=True)

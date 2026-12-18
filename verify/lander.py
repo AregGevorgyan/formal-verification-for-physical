@@ -219,6 +219,7 @@ def verify(design):
     P, alpha = found
     Pi = np.linalg.inv(np.array(P, float))
     return dict(out, verdict="proved", ms=ms2, lean=lean, alpha=float(alpha),
+                P=[[str(v) for v in row] for row in P],
                 funnel=[float(math.sqrt(Pi[0, 0])), float(math.sqrt(Pi[0, 0]) * math.exp(-float(alpha) * T))])
 
 

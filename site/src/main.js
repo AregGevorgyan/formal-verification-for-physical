@@ -22,7 +22,7 @@ const scenes = [
     claim: "In every pose the joint limits allow, the tool stays on its side of the fence.",
     knob: "Elbow stop", show: (d) => `${d}°`,
     nominal: (r) => `${r.nominal.pass ? "passes" : "fails"}, ${n(r.nominal.value * 1000)} mm clear`,
-    proved: (r) => `The closest pose still clears the fence by ${n(r.value * 1000, 1)} mm. Taylor models with rigorous rounding cover the whole range of joint angles.`,
+    proved: (r) => `The closest pose still clears the fence by ${n(r.value * 1000, 1)} mm. The proof holds for every shoulder and base angle, and Lean checks its polynomial steps.`,
     broken: (r) => `Shoulder at ${n(r.witness.shoulder * 180 / Math.PI, 1)}°, elbow on its stop: the tool is ${n(-r.value * 1000, 1)} mm through the fence.`,
   },
   {
@@ -37,6 +37,11 @@ const scenes = [
       : `One start, with thrust ${r.witness.mass > 1 ? "5% high" : "5% low"}, asks for ${n(r.witness.value, 1)}° of gimbal. The engine has 8°.`,
   },
 ];
+
+// Loaded only when a dropdown is first opened.
+const lean = import.meta.glob("../../lean/Certificates/*.lean", { query: "?raw", import: "default" });
+const listings = () => import("./listings.json").then((m) => m.default);
+const REPO = "https://github.com/AregGevorgyan/formal-verification-for-physical/blob/main/";
 
 const WORD = { proved: "proved", counterexample: "counterexample", undecided: "undecided" };
 const spent = (r) => r.ms + (r.search_ms ?? 0);   // proof time plus the numerical search before it
@@ -59,6 +64,18 @@ document.getElementById("scenes").innerHTML = scenes.map((s) => {
       <p class="why"></p>
     </div>
     <div class="view" role="img" aria-label="${s.title}, animated line drawing"></div>
+    <details>
+      <summary>Code, output and Lean certificate</summary>
+      <div class="listing">
+        <div><h3>Alkahest</h3><pre tabindex="0" data-k="code"></pre></div>
+        <div>
+          <h3>Output</h3><pre tabindex="0" data-k="out"></pre>
+          <h3>Lean certificate</h3><pre tabindex="0" data-k="lean"></pre>
+          <p class="note" data-k="note"></p>
+          <button type="button" hidden>Show the nearest proved design</button>
+        </div>
+      </div>
+    </details>
   </section>`;
 }).join("");
 
@@ -66,6 +83,45 @@ for (const s of scenes) {
   const el = document.getElementById(s.id), rows = data[s.id], input = el.querySelector("input");
   const put = (k, v) => { el.querySelector(`[data-k=${k}]`).textContent = v; };
   let view = null;
+  const details = el.querySelector("details"), jump = el.querySelector("button");
+
+  async function list() {
+    if (!details.open) return;
+    const at = input.value, r = rows[+at];
+    let item, cert;
+    try {
+      [item, cert] = await Promise.all([
+        listings().then((l) => l[s.id][r.design]),
+        r.lean ? lean[`../../lean/Certificates/${r.lean}.lean`]() : null,
+      ]);
+    } catch (e) {
+      console.error(e);
+      put("note", "This listing did not load. Reload the page to try again.");
+      return;
+    }
+    if (input.value !== at) return;   // the slider moved while this was loading
+    put("code", item?.code ?? "No funnel passed every check, and no simulated start failed, so there is no proof or counterexample to run.");
+    put("out", item?.out ?? "undecided");
+    const pre = el.querySelector("[data-k=lean]"), note = el.querySelector("[data-k=note]");
+    pre.hidden = !cert;
+    pre.textContent = cert ?? "";
+    note.textContent = cert ? "" : r.verdict === "counterexample"
+      ? "None. This design is refuted, so there is no proof to certify. The output above is the failing case."
+      : "None. This design is undecided.";
+    if (cert) {
+      const a = document.createElement("a");
+      a.href = `${REPO}lean/Certificates/${r.lean}.lean`;
+      a.textContent = `${r.lean}.lean`;
+      note.append(a, s.id === "disk" ? ", checked by Lean." : ", checked by Lean. It covers the polynomial steps of the proof.");
+    }
+    jump.hidden = !!cert;
+  }
+  details.addEventListener("toggle", list);
+  jump.addEventListener("click", () => {
+    const near = rows.map((r, i) => [Math.abs(i - input.value), i]).filter(([, i]) => rows[i].lean).sort((a, b) => a[0] - b[0]);
+    input.value = near[0][1];
+    update();
+  });
   function update() {
     const r = rows[+input.value], text = s.show(r.design);
     el.querySelector("output").textContent = text;
@@ -78,6 +134,7 @@ for (const s of scenes) {
       : r.verdict === "counterexample" ? s.broken(r)
       : "No proof found and no failing case found. The verifier says so instead of guessing.";
     view?.set(r);
+    list();
   }
   input.addEventListener("input", update);
   update();
@@ -92,6 +149,10 @@ for (const s of scenes) {
 
 const all = scenes.flatMap((s) => data[s.id]), count = (v) => all.filter((r) => r.verdict === v).length;
 const missed = all.filter((r) => r.verdict === "counterexample" && r.nominal.pass && !r.samples.failures).length;
-document.getElementById("loop").textContent =
-  `Across the ${all.length} designs on this page, the verifier proved ${count("proved")}, refuted ${count("counterexample")} and left ${count("undecided")} undecided, taking at most ${n(Math.max(...all.map(spent)) / 1000, 1)} s each. ${missed} of the refuted designs had passed both the nominal check and all ${N} random cases. A reward built on those checks would have paid for a broken part. A proof is a reward that cannot be gamed inside the model, and a counterexample tells the policy what to fix.`;
+document.getElementById("loop").innerHTML = [
+  `Fast: ${all.length} designs, at most ${n(Math.max(...all.map(spent)) / 1000, 1)} s each.`,
+  `Hard to game: ${missed} broken designs passed the nominal check and all ${N} random cases. None passed the verifier.`,
+  "Informative: a failure comes back as the exact case to fix.",
+  `Honest: ${count("undecided")} designs came back undecided, not guessed.`,
+].map((t) => `<li>${t}</li>`).join("");
 document.getElementById("version").textContent = data.alkahest;

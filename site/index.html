@@ -17,11 +17,15 @@
 <footer>
   <section>
     <h2>Why this fits a training run</h2>
-    <p id="loop"></p>
+    <ul id="loop"></ul>
   </section>
   <section>
     <h2>What is not proved</h2>
-    <p>These are proofs about models: a thin elastic disk, a rigid arm, a planar rigid booster. They say nothing about fatigue, heat, slosh or a wrong material card. FEA and test stands still decide whether the model is right. The proof removes the other question, whether some case inside the model was missed.</p>
+    <ul>
+      <li>That the model matches the hardware. FEA and testing still decide that.</li>
+      <li>Heat, fatigue and fuel slosh, which these models leave out.</li>
+      <li>The step from each inequality to the engineering claim, which is written out but not in Lean.</li>
+    </ul>
   </section>
   <p class="fine">Verified with <a href="https://github.com/alkahest-cas/alkahest">Alkahest</a> <span id="version"></span>. Results are computed ahead of time and replayed here. <a href="https://github.com/AregGevorgyan/formal-verification-for-physical">Source and certificates</a>. An independent demo.</p>
 </footer>

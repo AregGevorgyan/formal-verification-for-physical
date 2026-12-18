@@ -1,9 +1,15 @@
 """Robot cell: no pose the controller permits puts the arm through the fence.
 
 Links are straight and the fence bounds a half-space, so the arm is clear if its
-joints are. The elbow reaches at most L1, so the wrist is the binding joint. Its
-clearance is a trigonometric function of three joint angles; Taylor models bound
-it over the whole box of permitted angles.
+joints are. The elbow reaches at most L1, so the wrist is the binding joint.
+
+Write c, s for cos and sin of the shoulder and C, S for those of the elbow bend. The
+wrist's horizontal reach is r = c A + s B with A = L1 + L2 C and B = L2 S, and turning
+the base can only bring it closer to the fence by |r|. Three facts finish the proof:
+
+  1. C <= k for every bend from the stop to its maximum              (verified_sign)
+  2. (A^2 + B^2)(c^2 + s^2) - (c A + s B)^2 >= 0, so r^2 <= A^2 + B^2    (exact SOS)
+  3. A^2 + B^2 <= (FENCE - TOOL)^2 whenever C <= k and C^2 + S^2 = 1 (exact Putinar)
 """
 import math
 
@@ -24,6 +30,24 @@ def clearance(yaw, shoulder, elbow, cos=np.cos, num=float):
     return num(FENCE - TOOL) - reach * cos(yaw)
 
 
+def prove(stop):
+    """The three facts in the module docstring. Returns the two certificates, or None."""
+    pool = ak.ExprPool()
+    num = lambda v: rat(pool, v)
+    e, c, s, C, S, A, B = (pool.symbol(n) for n in ("e", "c", "s", "C", "S", "A", "B"))
+    k = F(math.ceil(math.cos(stop) * 10**6) + 1, 10**6)
+    if ak.verified_sign(num(k) - ak.cos(e), [(e, stop, ELBOW_MAX)], "positive") != "true":
+        return None
+    reach = ak.sos_decompose(ak.expand((A**2 + B**2) * (c**2 + s**2) - (c * A + s * B) ** 2), [A, B, c, s])
+    gap = ak.expand(num((FENCE - TOOL) ** 2) - (num(L1) + num(L2) * C) ** 2 - (num(L2) * S) ** 2)
+    try:
+        fence = ak.prove_nonneg_on(gap, [C, S], [num(k) - C], equalities=[C**2 + S**2 - 1])
+    except ak.SosError:
+        return None
+    assert reach.verify() and fence.verify()
+    return [reach, fence]
+
+
 def verify(stop_deg):
     stop = math.radians(stop_deg)
     out = {"design": stop_deg}
@@ -39,7 +63,6 @@ def verify(stop_deg):
     q = [pool.symbol(n) for n in ("yaw", "shoulder", "elbow")]
     num = lambda v: rat(pool, v)
     expr = clearance(*q, cos=ak.cos, num=num)
-    box = [(q[0], *YAW), (q[1], *SHOULDER), (q[2], stop, ELBOW_MAX)]
 
     def witness():
         """Guess the worst pose in floating point, then evaluate it in ball arithmetic."""
@@ -53,8 +76,11 @@ def verify(stop_deg):
         pose, ball = witness()
         if ball.hi < 0:
             return "counterexample"
-        return {"true": "proved", "false": "counterexample"}.get(
-            ak.verified_sign(expr, box, "positive"), "undecided")
+        certs = prove(stop)
+        if certs is None:
+            return "undecided"
+        out["lean"] = [c.to_lean() for c in certs]
+        return "proved"
 
     out["verdict"], out["ms"] = timed(decide)
     pose, ball = witness()
