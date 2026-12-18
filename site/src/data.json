@@ -1,0 +1,1832 @@
+{
+ "alkahest": "3.15.0",
+ "samples": 10000,
+ "disk": [
+  {
+   "design": 170,
+   "nominal": {
+    "value": 654.2557277619303,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 669.5164909814753
+   },
+   "ms": 1359.3001253902912,
+   "verdict": "proved",
+   "value": 673.9549201678557,
+   "lean": "Disk170",
+   "theorems": 2
+  },
+  {
+   "design": 172,
+   "nominal": {
+    "value": 667.5852094984353,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 683.1554487289559
+   },
+   "ms": 1485.214939340949,
+   "verdict": "proved",
+   "value": 687.6836386651141,
+   "lean": "Disk172",
+   "theorems": 2
+  },
+  {
+   "design": 174,
+   "nominal": {
+    "value": 681.0602618834797,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 696.9433760257024
+   },
+   "ms": 1563.9037052169442,
+   "verdict": "proved",
+   "value": 701.562315837322,
+   "lean": "Disk174",
+   "theorems": 2
+  },
+  {
+   "design": 176,
+   "nominal": {
+    "value": 694.6807461176599,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 710.8801301584973
+   },
+   "ms": 1604.3463423848152,
+   "verdict": "proved",
+   "value": 715.5908077164717,
+   "lean": "Disk176",
+   "theorems": 2
+  },
+  {
+   "design": 178,
+   "nominal": {
+    "value": 708.4465313851804,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 724.9655766266949
+   },
+   "ms": 1653.5140974447131,
+   "verdict": "proved",
+   "value": 729.7689786210899,
+   "lean": "Disk178",
+   "theorems": 2
+  },
+  {
+   "design": 180,
+   "nominal": {
+    "value": 722.3574942864085,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 739.1995885582214
+   },
+   "ms": 1636.0369184985757,
+   "verdict": "proved",
+   "value": 744.096700566853,
+   "lean": "Disk180",
+   "theorems": 2
+  },
+  {
+   "design": 182,
+   "nominal": {
+    "value": 736.4135183182286,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 753.5820461747974
+   },
+   "ms": 1652.2166253998876,
+   "verdict": "proved",
+   "value": 758.5738527268859,
+   "lean": "Disk182",
+   "theorems": 2
+  },
+  {
+   "design": 184,
+   "nominal": {
+    "value": 750.6144933975659,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 768.1128363016046
+   },
+   "ms": 1626.1895587667823,
+   "verdict": "proved",
+   "value": 773.2003209369268,
+   "lean": "Disk184",
+   "theorems": 2
+  },
+  {
+   "design": 186,
+   "nominal": {
+    "value": 764.9603154239398,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 782.7918519171375
+   },
+   "ms": 1760.6907486915588,
+   "verdict": "proved",
+   "value": 787.9759972410533,
+   "lean": "Disk186",
+   "theorems": 2
+  },
+  {
+   "design": 188,
+   "nominal": {
+    "value": 779.4508858773723,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 797.6189917394515
+   },
+   "ms": 1734.9966540932655,
+   "verdict": "proved",
+   "value": 802.9007794741453,
+   "lean": "Disk188",
+   "theorems": 2
+  },
+  {
+   "design": 190,
+   "nominal": {
+    "value": 794.0861114483503,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 812.5941598454125
+   },
+   "ms": 1857.242826372385,
+   "verdict": "proved",
+   "value": 817.9745708776586,
+   "lean": "Disk190",
+   "theorems": 2
+  },
+  {
+   "design": 192,
+   "nominal": {
+    "value": 808.8659036968995,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 827.7172653199112
+   },
+   "ms": 1455.216214992106,
+   "verdict": "proved",
+   "value": 833.1972797456436,
+   "lean": "Disk192",
+   "theorems": 2
+  },
+  {
+   "design": 194,
+   "nominal": {
+    "value": 823.7901787381321,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 842.9882219323284
+   },
+   "ms": 1887.5489952042699,
+   "verdict": "proved",
+   "value": 848.5688190982684,
+   "lean": "Disk194",
+   "theorems": 2
+  },
+  {
+   "design": 196,
+   "nominal": {
+    "value": 838.8588569518935,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 858.4069478378096
+   },
+   "ms": 24.972885847091675,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 864.0891063803801
+  },
+  {
+   "design": 198,
+   "nominal": {
+    "value": 854.0718627143783,
+    "pass": true
+   },
+   "samples": {
+    "failures": 21,
+    "worst": 873.973365301149
+   },
+   "ms": 25.40078852325678,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 879.7580631828878
+  },
+  {
+   "design": 200,
+   "nominal": {
+    "value": 869.4291241498022,
+    "pass": false
+   },
+   "samples": {
+    "failures": 74,
+    "worst": 889.6874004413146
+   },
+   "ms": 25.32809041440487,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 895.5756149849759
+  },
+  {
+   "design": 202,
+   "nominal": {
+    "value": 884.9305729003948,
+    "pass": false
+   },
+   "samples": {
+    "failures": 146,
+    "worst": 905.548982994835
+   },
+   "ms": 25.217700749635696,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 911.5416909153533
+  },
+  {
+   "design": 204,
+   "nominal": {
+    "value": 900.5761439131599,
+    "pass": false
+   },
+   "samples": {
+    "failures": 233,
+    "worst": 921.558046096435
+   },
+   "ms": 25.615977123379707,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 927.6562235309119
+  },
+  {
+   "design": 206,
+   "nominal": {
+    "value": 916.3657752419854,
+    "pass": false
+   },
+   "samples": {
+    "failures": 318,
+    "worst": 937.7145260754739
+   },
+   "ms": 25.223853066563606,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 943.9191486113311
+  },
+  {
+   "design": 208,
+   "nominal": {
+    "value": 932.2994078638347,
+    "pass": false
+   },
+   "samples": {
+    "failures": 396,
+    "worst": 954.0183622668715
+   },
+   "ms": 24.894658476114273,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 960.3304049683052
+  },
+  {
+   "design": 210,
+   "nominal": {
+    "value": 948.376985507858,
+    "pass": false
+   },
+   "samples": {
+    "failures": 474,
+    "worst": 970.4694968353293
+   },
+   "ms": 24.937779642641544,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 976.8899342681862
+  },
+  {
+   "design": 212,
+   "nominal": {
+    "value": 964.5984544963752,
+    "pass": false
+   },
+   "samples": {
+    "failures": 553,
+    "worst": 987.0678746117712
+   },
+   "ms": 24.750083684921265,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 993.5976808669582
+  },
+  {
+   "design": 214,
+   "nominal": {
+    "value": 980.9637635967812,
+    "pass": false
+   },
+   "samples": {
+    "failures": 634,
+    "worst": 1003.813442941017
+   },
+   "ms": 24.821899831295013,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 1010.4535916565488
+  },
+  {
+   "design": 216,
+   "nominal": {
+    "value": 997.4728638835041,
+    "pass": false
+   },
+   "samples": {
+    "failures": 702,
+    "worst": 1020.7061515398055
+   },
+   "ms": 24.772646836936474,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 1027.4576159215826
+  },
+  {
+   "design": 218,
+   "nominal": {
+    "value": 1014.1257086092288,
+    "pass": false
+   },
+   "samples": {
+    "failures": 770,
+    "worst": 1037.7459523643472
+   },
+   "ms": 24.606481194496155,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 1044.6097052057519
+  },
+  {
+   "design": 220,
+   "nominal": {
+    "value": 1030.9222530846678,
+    "pass": false
+   },
+   "samples": {
+    "failures": 861,
+    "worst": 1054.9327994866735
+   },
+   "ms": 24.982554838061333,
+   "verdict": "counterexample",
+   "witness": {
+    "w": 1.0,
+    "d": 1.0,
+    "c": 1.0
+   },
+   "value": 1061.909813187064
+  }
+ ],
+ "cell": [
+  {
+   "design": 30,
+   "nominal": {
+    "value": -0.0794228634059948,
+    "pass": false
+   },
+   "samples": {
+    "failures": 174,
+    "worst": -0.1316507898320738
+   },
+   "verdict": "counterexample",
+   "ms": 0.17409026622772217,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.24603897563968208,
+    "elbow": 0.5235987755982988
+   },
+   "value": -0.14227786365450099
+  },
+  {
+   "design": 31,
+   "nominal": {
+    "value": -0.0714505706319013,
+    "pass": false
+   },
+   "samples": {
+    "failures": 167,
+    "worst": -0.12887874279795009
+   },
+   "verdict": "counterexample",
+   "ms": 0.028284266591072083,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.254214272448533,
+    "elbow": 0.5410520681182421
+   },
+   "value": -0.13838973172168095
+  },
+  {
+   "design": 32,
+   "nominal": {
+    "value": -0.06324328654078348,
+    "pass": false
+   },
+   "samples": {
+    "failures": 162,
+    "worst": -0.12587199850710418
+   },
+   "verdict": "counterexample",
+   "ms": 0.02649053931236267,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.2623869040496749,
+    "elbow": 0.5585053606381855
+   },
+   "value": -0.1343773305039609
+  },
+  {
+   "design": 33,
+   "nominal": {
+    "value": -0.05480351115088178,
+    "pass": false
+   },
+   "samples": {
+    "failures": 150,
+    "worst": -0.1226314591905644
+   },
+   "verdict": "counterexample",
+   "ms": 0.026038847863674164,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.2705567664072463,
+    "elbow": 0.5759586531581288
+   },
+   "value": -0.13024096925620496
+  },
+  {
+   "design": 34,
+   "nominal": {
+    "value": -0.04613381529953742,
+    "pass": false
+   },
+   "samples": {
+    "failures": 148,
+    "worst": -0.11915809723402027
+   },
+   "verdict": "counterexample",
+   "ms": 0.025779008865356445,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.2787237536016288,
+    "elbow": 0.5934119456780721
+   },
+   "value": -0.12598096682564522
+  },
+  {
+   "design": 35,
+   "nominal": {
+    "value": -0.03723683986009263,
+    "pass": false
+   },
+   "samples": {
+    "failures": 145,
+    "worst": -0.11545295488603968
+   },
+   "verdict": "counterexample",
+   "ms": 0.025519169867038727,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.2868877577431129,
+    "elbow": 0.6108652381980153
+   },
+   "value": -0.12159765163130037
+  },
+  {
+   "design": 36,
+   "nominal": {
+    "value": -0.028115294937452795,
+    "pass": false
+   },
+   "samples": {
+    "failures": 138,
+    "worst": -0.11151714394532242
+   },
+   "verdict": "counterexample",
+   "ms": 0.025068409740924835,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.29504866888259157,
+    "elbow": 0.6283185307179586
+   },
+   "value": -0.11709136164284926
+  },
+  {
+   "design": 37,
+   "nominal": {
+    "value": -0.01877195904256368,
+    "pass": false
+   },
+   "samples": {
+    "failures": 124,
+    "worst": -0.10735184542708232
+   },
+   "verdict": "counterexample",
+   "ms": 0.025548972189426422,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.30320637491911656,
+    "elbow": 0.6457718232379019
+   },
+   "value": -0.11246244435896915
+  },
+  {
+   "design": 38,
+   "nominal": {
+    "value": -0.00920967824604979,
+    "pass": false
+   },
+   "samples": {
+    "failures": 117,
+    "worst": -0.10295830920866256
+   },
+   "verdict": "counterexample",
+   "ms": 0.02506747841835022,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.31136076150414677,
+    "elbow": 0.6632251157578453
+   },
+   "value": -0.10771125678514784
+  },
+  {
+   "design": 39,
+   "nominal": {
+    "value": 0.000568634688726144,
+    "pass": true
+   },
+   "samples": {
+    "failures": 111,
+    "worst": -0.09833785365448677
+   },
+   "verdict": "counterexample",
+   "ms": 0.0361194834113121,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.31951171194230454,
+    "elbow": 0.6806784082777885
+   },
+   "value": -0.10283816541098063
+  },
+  {
+   "design": 40,
+   "nominal": {
+    "value": 0.010560001192919888,
+    "pass": true
+   },
+   "samples": {
+    "failures": 97,
+    "worst": -0.09349186522045594
+   },
+   "verdict": "counterexample",
+   "ms": 0.02514757215976715,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.3276591070884507,
+    "elbow": 0.6981317007977318
+   },
+   "value": -0.0978435461869627
+  },
+  {
+   "design": 41,
+   "nominal": {
+    "value": 0.020761377799505265,
+    "pass": true
+   },
+   "samples": {
+    "failures": 87,
+    "worst": -0.08842179803791894
+   },
+   "verdict": "counterexample",
+   "ms": 0.025918707251548767,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.3358028252408748,
+    "elbow": 0.7155849933176751
+   },
+   "value": -0.09272778450078897
+  },
+  {
+   "design": 42,
+   "nominal": {
+    "value": 0.031169657070345025,
+    "pass": true
+   },
+   "samples": {
+    "failures": 83,
+    "worst": -0.08312917347733029
+   },
+   "verdict": "counterexample",
+   "ms": 0.02573896199464798,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.34394274203038916,
+    "elbow": 0.7330382858376184
+   },
+   "value": -0.08749127515317315
+  },
+  {
+   "design": 43,
+   "nominal": {
+    "value": 0.041781668542746564,
+    "pass": true
+   },
+   "samples": {
+    "failures": 79,
+    "worst": -0.07761557969173483
+   },
+   "verdict": "counterexample",
+   "ms": 0.028314068913459778,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.35207873030510245,
+    "elbow": 0.7504915783575618
+   },
+   "value": -0.08213442233319905
+  },
+  {
+   "design": 44,
+   "nominal": {
+    "value": 0.05259417969521385,
+    "pass": true
+   },
+   "samples": {
+    "failures": 72,
+    "worst": -0.07188267114021252
+   },
+   "verdict": "counterexample",
+   "ms": 0.025607645511627197,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.360210660010635,
+    "elbow": 0.767944870877505
+   },
+   "value": -0.076657639593218
+  },
+  {
+   "design": 45,
+   "nominal": {
+    "value": 0.0636038969321071,
+    "pass": true
+   },
+   "samples": {
+    "failures": 61,
+    "worst": -0.06593216809142555
+   },
+   "verdict": "counterexample",
+   "ms": 0.025578774511814117,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.3683383980655261,
+    "elbow": 0.7853981633974483
+   },
+   "value": -0.07106134982330606
+  },
+  {
+   "design": 46,
+   "nominal": {
+    "value": 0.0748074665869023,
+    "pass": true
+   },
+   "samples": {
+    "failures": 49,
+    "worst": -0.059765856107420134
+   },
+   "verdict": "counterexample",
+   "ms": 0.026800669729709625,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.3764618082315691,
+    "elbow": 0.8028514559173916
+   },
+   "value": -0.06534598522529712
+  },
+  {
+   "design": 47,
+   "nominal": {
+    "value": 0.08620147594375127,
+    "pass": true
+   },
+   "samples": {
+    "failures": 43,
+    "worst": -0.05338558550783201
+   },
+   "verdict": "counterexample",
+   "ms": 0.18378905951976776,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.38458075097879446,
+    "elbow": 0.8203047484373349
+   },
+   "value": -0.05951198728640679
+  },
+  {
+   "design": 48,
+   "nominal": {
+    "value": 0.09778245427702759,
+    "pass": true
+   },
+   "samples": {
+    "failures": 35,
+    "worst": -0.04679327081466589
+   },
+   "verdict": "counterexample",
+   "ms": 0.02611987292766571,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.39269508334480324,
+    "elbow": 0.8377580409572782
+   },
+   "value": -0.0535598067524648
+  },
+  {
+   "design": 49,
+   "nominal": {
+    "value": 0.10954687390854323,
+    "pass": true
+   },
+   "samples": {
+    "failures": 27,
+    "worst": -0.03999089017780455
+   },
+   "verdict": "counterexample",
+   "ms": 0.025629065930843353,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.400804658788141,
+    "elbow": 0.8552113334772214
+   },
+   "value": -0.047489903600773264
+  },
+  {
+   "design": 50,
+   "nominal": {
+    "value": 0.12149115128211463,
+    "pass": true
+   },
+   "samples": {
+    "failures": 21,
+    "worst": -0.03298048478142768
+   },
+   "verdict": "counterexample",
+   "ms": 0.028304755687713623,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.40890932703537497,
+    "elbow": 0.8726646259971648
+   },
+   "value": -0.04130274701260967
+  },
+  {
+   "design": 51,
+   "nominal": {
+    "value": 0.13361164805514614,
+    "pass": true
+   },
+   "samples": {
+    "failures": 15,
+    "worst": -0.02661733038174785
+   },
+   "verdict": "counterexample",
+   "ms": 0.025919638574123383,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.41700893392152755,
+    "elbow": 0.8901179185171081
+   },
+   "value": -0.03499881534539496
+  },
+  {
+   "design": 52,
+   "nominal": {
+    "value": 0.1459046722069075,
+    "pass": true
+   },
+   "samples": {
+    "failures": 7,
+    "worst": -0.020411816241037162
+   },
+   "verdict": "counterexample",
+   "ms": 0.02564862370491028,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.42510332122348815,
+    "elbow": 0.9075712110370514
+   },
+   "value": -0.02857859610454702
+  },
+  {
+   "design": 53,
+   "nominal": {
+    "value": 0.15836647916315627,
+    "pass": true
+   },
+   "samples": {
+    "failures": 5,
+    "worst": -0.013995456458661737
+   },
+   "verdict": "counterexample",
+   "ms": 0.02568960189819336,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.43319232648600975,
+    "elbow": 0.9250245035569946
+   },
+   "value": -0.02204258591504252
+  },
+  {
+   "design": 54,
+   "nominal": {
+    "value": 0.17099327293677424,
+    "pass": true
+   },
+   "samples": {
+    "failures": 4,
+    "worst": -0.007370154315133215
+   },
+   "verdict": "counterexample",
+   "ms": 0.025537796318531036,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.4412757828398693,
+    "elbow": 0.9424777960769379
+   },
+   "value": -0.01539129049271012
+  },
+  {
+   "design": 55,
+   "nominal": {
+    "value": 0.18378120728405856,
+    "pass": true
+   },
+   "samples": {
+    "failures": 1,
+    "worst": -0.0005378750693949552
+   },
+   "verdict": "counterexample",
+   "ms": 0.0257883220911026,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.4493535188117412,
+    "elbow": 0.9599310885968813
+   },
+   "value": -0.008625224615280782
+  },
+  {
+   "design": 56,
+   "nominal": {
+    "value": 0.19672638687632782,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 0.0062461091655436896
+   },
+   "verdict": "counterexample",
+   "ms": 0.02550799399614334,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.45742535812531443,
+    "elbow": 0.9773843811168246
+   },
+   "value": -0.0017449120932207845
+  },
+  {
+   "design": 57,
+   "nominal": {
+    "value": 0.20982486848647564,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 0.012659144646108844
+   },
+   "verdict": "proved",
+   "ms": 1654.6866912394762,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.4654911194931408,
+    "elbow": 0.9948376736367679
+   },
+   "value": 0.005249114259623877
+  },
+  {
+   "design": 58,
+   "nominal": {
+    "value": 0.22307266219011557,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 0.019283401296986247
+   },
+   "verdict": "proved",
+   "ms": 1654.650704935193,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.4735506163986818,
+    "elbow": 1.0122909661567112
+   },
+   "value": 0.01235631265554215
+  },
+  {
+   "design": 59,
+   "nominal": {
+    "value": 0.23646573258095116,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 0.02611689470596268
+   },
+   "verdict": "proved",
+   "ms": 1654.6521680429578,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.48160365686797785,
+    "elbow": 1.0297442586766545
+   },
+   "value": 0.019576132362600026
+  },
+  {
+   "design": 60,
+   "nominal": {
+    "value": 0.24999999999999978,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 0.03315757778028683
+   },
+   "verdict": "proved",
+   "ms": 1629.705491475761,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.4896500432303293,
+    "elbow": 1.0471975511965976
+   },
+   "value": 0.026908013734376415
+  },
+  {
+   "design": 61,
+   "nominal": {
+    "value": 0.26367134177829654,
+    "pass": true
+   },
+   "samples": {
+    "failures": 0,
+    "worst": 0.04040334135991008
+   },
+   "verdict": "proved",
+   "ms": 1654.493005014956,
+   "witness": {
+    "yaw": 0.0,
+    "shoulder": 0.49768957186734103,
+    "elbow": 1.064650843716541
+   },
+   "value": 0.03435138823975771
+  }
+ ],
+ "lander": [
+  {
+   "design": 10,
+   "nominal": {
+    "pass": true,
+    "miss": 1.952161346727047,
+    "gimbal": 0.3578190758037928
+   },
+   "samples": {
+    "failures": 1715,
+    "miss": 3.5171063366110538,
+    "gimbal": 1.9418375519942597
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 0.95,
+    "kind": "pad",
+    "t": 16.0,
+    "value": 3.812858397543539
+   },
+   "ms": 2954.572584480047
+  },
+  {
+   "design": 11,
+   "nominal": {
+    "pass": true,
+    "miss": 1.7208353403085648,
+    "gimbal": 0.4329610817225893
+   },
+   "samples": {
+    "failures": 1001,
+    "miss": 3.0352408602959073,
+    "gimbal": 2.0621428505962127
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 0.95,
+    "kind": "pad",
+    "t": 16.0,
+    "value": 3.294549136995146
+   },
+   "ms": 2920.4555144533515
+  },
+  {
+   "design": 12,
+   "nominal": {
+    "pass": true,
+    "miss": 1.5061376812641862,
+    "gimbal": 0.5152594691574617
+   },
+   "samples": {
+    "failures": 410,
+    "miss": 2.6031701298624212,
+    "gimbal": 2.1897871829445332
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 0.95,
+    "kind": "pad",
+    "t": 16.0,
+    "value": 2.828003795382629
+   },
+   "ms": 2949.51753038913
+  },
+  {
+   "design": 13,
+   "nominal": {
+    "pass": true,
+    "miss": 1.309607602006239,
+    "gimbal": 0.6047142381084099
+   },
+   "samples": {
+    "failures": 51,
+    "miss": 2.2193556048978578,
+    "gimbal": 2.324770549039221
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 0.95,
+    "kind": "pad",
+    "t": 16.0,
+    "value": 2.4120023863860824
+   },
+   "ms": 2910.9933245927095
+  },
+  {
+   "design": 14,
+   "nominal": {
+    "pass": true,
+    "miss": 1.131983236244749,
+    "gimbal": 0.7013253885754339
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 1.8815422024305644,
+    "gimbal": 2.467092948880276
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 0.95,
+    "kind": "pad",
+    "t": 16.0,
+    "value": 2.044532131795899
+   },
+   "ms": 2979.0211664512753
+  },
+  {
+   "design": 15,
+   "nominal": {
+    "pass": true,
+    "miss": 0.9733348416370772,
+    "gimbal": 0.8050929205585338
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 1.5869162194493727,
+    "gimbal": 2.6167543824676986
+   },
+   "search_ms": 613.088458776474,
+   "verdict": "undecided",
+   "ms": 3727.162903174758
+  },
+  {
+   "design": 16,
+   "nominal": {
+    "pass": true,
+    "miss": 0.8331925722556158,
+    "gimbal": 0.9160168340577096
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 1.3322550278485998,
+    "gimbal": 2.773754849801489
+   },
+   "search_ms": 581.5025623887777,
+   "verdict": "proved",
+   "ms": 3692.0560048893094,
+   "alpha": 0.13,
+   "funnel": [
+    14.522790426544514,
+    1.8143352897037472
+   ],
+   "lean": "Lander16",
+   "theorems": 14
+  },
+  {
+   "design": 17,
+   "nominal": {
+    "pass": true,
+    "miss": 0.7106668891702522,
+    "gimbal": 1.0340971290729613
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 1.1140664333787986,
+    "gimbal": 2.9380943508816464
+   },
+   "search_ms": 580.9797002002597,
+   "verdict": "proved",
+   "ms": 3751.289114356041,
+   "alpha": 0.14,
+   "funnel": [
+    14.59559849981007,
+    1.553825586809846
+   ],
+   "lean": "Lander17",
+   "theorems": 14
+  },
+  {
+   "design": 18,
+   "nominal": {
+    "pass": true,
+    "miss": 0.6045599159017816,
+    "gimbal": 1.1593338056042888
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.9287158330916582,
+    "gimbal": 3.109772885708171
+   },
+   "search_ms": 600.3983039408922,
+   "verdict": "proved",
+   "ms": 3717.482140287757,
+   "alpha": 0.15,
+   "funnel": [
+    14.69977394531946,
+    1.333533406136414
+   ],
+   "lean": "Lander18",
+   "theorems": 14
+  },
+  {
+   "design": 19,
+   "nominal": {
+    "pass": true,
+    "miss": 0.5134662985989412,
+    "gimbal": 1.291726863651692
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.7768114830813436,
+    "gimbal": 3.2887904542810626
+   },
+   "search_ms": 560.9357580542564,
+   "verdict": "proved",
+   "ms": 3718.7543865293264,
+   "alpha": 0.16,
+   "funnel": [
+    14.846554735167807,
+    1.14770906027939
+   ],
+   "lean": "Lander19",
+   "theorems": 14
+  },
+  {
+   "design": 20,
+   "nominal": {
+    "pass": true,
+    "miss": 0.4358624161274805,
+    "gimbal": 1.4312763032151712
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.6533795228033148,
+    "gimbal": 3.475147056600322
+   },
+   "search_ms": 585.2076839655638,
+   "verdict": "proved",
+   "ms": 3685.9485330060124,
+   "alpha": 0.17,
+   "funnel": [
+    15.066710181350764,
+    0.9925158332102666
+   ],
+   "lean": "Lander20",
+   "theorems": 14
+  },
+  {
+   "design": 21,
+   "nominal": {
+    "pass": true,
+    "miss": 0.37018309927530346,
+    "gimbal": 1.5779821242947263
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.550505656141248,
+    "gimbal": 3.668842692665949
+   },
+   "search_ms": 564.4288472831249,
+   "verdict": "proved",
+   "ms": 3655.182841233909,
+   "alpha": 0.18,
+   "funnel": [
+    15.377400995658798,
+    0.8632067578966784
+   ],
+   "lean": "Lander21",
+   "theorems": 14
+  },
+  {
+   "design": 22,
+   "nominal": {
+    "pass": true,
+    "miss": 0.314885356110084,
+    "gimbal": 1.7318443268903572
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.4650374451649855,
+    "gimbal": 3.8760504191523695
+   },
+   "search_ms": 589.9016326293349,
+   "verdict": "proved",
+   "ms": 3782.502142712474,
+   "alpha": 0.19,
+   "funnel": [
+    15.809524151733411,
+    0.7562468407540279
+   ],
+   "lean": "Lander22",
+   "theorems": 14
+  },
+  {
+   "design": 23,
+   "nominal": {
+    "pass": true,
+    "miss": 0.2684989558858463,
+    "gimbal": 1.892862911002064
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.3941459214160025,
+    "gimbal": 4.091758020507373
+   },
+   "search_ms": 611.1986916512251,
+   "verdict": "proved",
+   "ms": 3760.4169975966215,
+   "alpha": 0.2,
+   "funnel": [
+    16.446382584589962,
+    0.6703908016193058
+   ],
+   "lean": "Lander23",
+   "theorems": 14
+  },
+  {
+   "design": 24,
+   "nominal": {
+    "pass": true,
+    "miss": 0.2296640889700471,
+    "gimbal": 2.0610378766298467
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.3353436991233317,
+    "gimbal": 4.31501337002425
+   },
+   "search_ms": 573.6333560198545,
+   "verdict": "proved",
+   "ms": 3690.3945822268724,
+   "alpha": 0.2,
+   "funnel": [
+    14.542942239177036,
+    0.5928023779989322
+   ],
+   "lean": "Lander24",
+   "theorems": 14
+  },
+  {
+   "design": 25,
+   "nominal": {
+    "pass": true,
+    "miss": 0.19715668564800218,
+    "gimbal": 2.236369223773705
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.2864870759917497,
+    "gimbal": 4.545816467703
+   },
+   "search_ms": 626.0568927973509,
+   "verdict": "proved",
+   "ms": 3746.373264119029,
+   "alpha": 0.21,
+   "funnel": [
+    15.22561501476826,
+    0.528865680130875
+   ],
+   "lean": "Lander25",
+   "theorems": 14
+  },
+  {
+   "design": 26,
+   "nominal": {
+    "pass": true,
+    "miss": 0.16990233133395247,
+    "gimbal": 2.4188569524336394
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.24576426658135617,
+    "gimbal": 4.784167313543624
+   },
+   "search_ms": 542.7017910405993,
+   "verdict": "proved",
+   "ms": 3748.1387248262763,
+   "alpha": 0.22,
+   "funnel": [
+    16.39096981672233,
+    0.4851634484289472
+   ],
+   "lean": "Lander26",
+   "theorems": 14
+  },
+  {
+   "design": 27,
+   "nominal": {
+    "pass": true,
+    "miss": 0.14698004706489223,
+    "gimbal": 2.6085010626096494
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.21167228124959292,
+    "gimbal": 5.030065907546122
+   },
+   "search_ms": 602.5803359225392,
+   "verdict": "proved",
+   "ms": 3783.84630382061,
+   "alpha": 0.22,
+   "funnel": [
+    15.211042438348883,
+    0.4502382644899616
+   ],
+   "lean": "Lander27",
+   "theorems": 14
+  },
+  {
+   "design": 28,
+   "nominal": {
+    "pass": true,
+    "miss": 0.12761749807748451,
+    "gimbal": 2.8053015543017357
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.18298524911301747,
+    "gimbal": 5.283512249710494
+   },
+   "search_ms": 594.7076538577676,
+   "verdict": "proved",
+   "ms": 3714.7855730727315,
+   "alpha": 0.22,
+   "funnel": [
+    14.808930953961866,
+    0.43833599167758325
+   ],
+   "lean": "Lander28",
+   "theorems": 14
+  },
+  {
+   "design": 29,
+   "nominal": {
+    "pass": true,
+    "miss": 0.11117943439567789,
+    "gimbal": 3.0092584275098977
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.15871716571437608,
+    "gimbal": 5.544506340036741
+   },
+   "search_ms": 584.4713160768151,
+   "verdict": "proved",
+   "ms": 3694.564045406878,
+   "alpha": 0.23,
+   "funnel": [
+    17.520577235498443,
+    0.441921078709632
+   ],
+   "lean": "Lander29",
+   "theorems": 14
+  },
+  {
+   "design": 30,
+   "nominal": {
+    "pass": true,
+    "miss": 0.09715133937493764,
+    "gimbal": 3.220371682234135
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.13808210442419977,
+    "gimbal": 5.813048178524861
+   },
+   "search_ms": 598.0066852644086,
+   "verdict": "proved",
+   "ms": 3738.6718466877937,
+   "alpha": 0.22,
+   "funnel": [
+    15.942856986528591,
+    0.47189956176372705
+   ],
+   "lean": "Lander30",
+   "theorems": 14
+  },
+  {
+   "design": 31,
+   "nominal": {
+    "pass": true,
+    "miss": 0.08512034831541708,
+    "gimbal": 3.438641318474449
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.12045484565538572,
+    "gimbal": 6.089137765174856
+   },
+   "search_ms": 595.2603220939636,
+   "verdict": "proved",
+   "ms": 3693.3192824944854,
+   "alpha": 0.21,
+   "funnel": [
+    16.26246571994926,
+    0.5648809578623718
+   ],
+   "lean": "Lander31",
+   "theorems": 14
+  },
+  {
+   "design": 32,
+   "nominal": {
+    "pass": true,
+    "miss": 0.07475548311196233,
+    "gimbal": 3.6640673362308385
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.10533463290094568,
+    "gimbal": 6.372775099986723
+   },
+   "search_ms": 590.7334005460143,
+   "verdict": "proved",
+   "ms": 3694.175597280264,
+   "alpha": 0.19,
+   "funnel": [
+    16.488686116198714,
+    0.7887344782728883
+   ],
+   "lean": "Lander32",
+   "theorems": 14
+  },
+  {
+   "design": 33,
+   "nominal": {
+    "pass": true,
+    "miss": 0.06578911524626066,
+    "gimbal": 3.8966497355033036
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.09231434692088347,
+    "gimbal": 6.663960182960464
+   },
+   "search_ms": 577.8129491955042,
+   "verdict": "proved",
+   "ms": 3735.8775744214654,
+   "alpha": 0.16,
+   "funnel": [
+    17.42523943574735,
+    1.3470536117427998
+   ],
+   "lean": "Lander33",
+   "theorems": 14
+  },
+  {
+   "design": 34,
+   "nominal": {
+    "pass": true,
+    "miss": 0.05800130556332809,
+    "gimbal": 4.136388516291845
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.08107404484093177,
+    "gimbal": 6.963237916852496
+   },
+   "search_ms": 571.2125422433019,
+   "verdict": "undecided",
+   "ms": 3650.587131269276
+  },
+  {
+   "design": 35,
+   "nominal": {
+    "pass": true,
+    "miss": 0.05120826668694188,
+    "gimbal": 4.383283678596462
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.07140234534699864,
+    "gimbal": 7.278726913161651
+   },
+   "search_ms": 572.7664707228541,
+   "verdict": "undecided",
+   "ms": 66.35661888867617
+  },
+  {
+   "design": 36,
+   "nominal": {
+    "pass": true,
+    "miss": 0.04525565030753252,
+    "gimbal": 4.637335222417155
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.06294044718053954,
+    "gimbal": 7.602040221873732
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 1.05,
+    "kind": "gimbal",
+    "t": 0.0,
+    "value": 8.101918423887378
+   },
+   "ms": 3915.505101904273
+  },
+  {
+   "design": 37,
+   "nominal": {
+    "pass": true,
+    "miss": 0.04001668336929115,
+    "gimbal": 4.898543147753924
+   },
+   "samples": {
+    "failures": 0,
+    "miss": 0.05551746042982943,
+    "gimbal": 7.933177842988738
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 1.05,
+    "kind": "gimbal",
+    "t": 0.0,
+    "value": 8.444082915124756
+   },
+   "ms": 3783.185800537467
+  },
+  {
+   "design": 38,
+   "nominal": {
+    "pass": true,
+    "miss": 0.035394382685625995,
+    "gimbal": 5.166907454606768
+   },
+   "samples": {
+    "failures": 11,
+    "miss": 0.04908380595507167,
+    "gimbal": 8.272139776506672
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 1.05,
+    "kind": "gimbal",
+    "t": 0.0,
+    "value": 8.794298335567717
+   },
+   "ms": 3856.62320908159
+  },
+  {
+   "design": 39,
+   "nominal": {
+    "pass": true,
+    "miss": 0.03132620056109621,
+    "gimbal": 5.442428142975689
+   },
+   "samples": {
+    "failures": 36,
+    "miss": 0.043450374029380436,
+    "gimbal": 8.618926022427528
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 1.05,
+    "kind": "gimbal",
+    "t": 0.0,
+    "value": 9.152564685216266
+   },
+   "ms": 3790.5491162091494
+  },
+  {
+   "design": 40,
+   "nominal": {
+    "pass": true,
+    "miss": 0.027788548320668353,
+    "gimbal": 5.725105212860685
+   },
+   "samples": {
+    "failures": 76,
+    "miss": 0.038594352395314294,
+    "gimbal": 8.97353658075131
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 1.05,
+    "kind": "gimbal",
+    "t": 0.0,
+    "value": 9.518881964070397
+   },
+   "ms": 3661.8371922522783
+  },
+  {
+   "design": 41,
+   "nominal": {
+    "pass": true,
+    "miss": 0.024797788883129866,
+    "gimbal": 6.0149386642617575
+   },
+   "samples": {
+    "failures": 156,
+    "miss": 0.034533878264970355,
+    "gimbal": 9.335971451478017
+   },
+   "verdict": "counterexample",
+   "witness": {
+    "start": [
+     4.5,
+     0.3,
+     0.01,
+     0.0
+    ],
+    "mass": 1.05,
+    "kind": "gimbal",
+    "t": 0.0,
+    "value": 9.893250172130115
+   },
+   "ms": 3675.4729822278023
+  }
+ ]
+}

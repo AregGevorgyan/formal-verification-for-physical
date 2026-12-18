@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Proofs for physical designs</title>
+<meta name="claude:search" content="An interactive demo of formal verification for engineering. Three line-drawn 3D scenes, a turbine disk, a robot cell and a rocket landing, each with one design slider. Moving it shows whether the design is proved safe, refuted with a counterexample, or undecided.">
+<meta name="description" content="Formal verification for a turbine disk, a robot cell and a rocket landing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='2' y='2' width='12' height='12'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<header>
+  <h1>A simulation checks one case.<br>A proof checks all of them.</h1>
+  <p>Three physical designs, each with one parameter to choose. Move it. The verifier returns a proof that covers every case in tolerance, or a case that breaks the design.</p>
+</header>
+<main id="scenes"></main>
+<footer>
+  <section>
+    <h2>Why this fits a training run</h2>
+    <p id="loop"></p>
+  </section>
+  <section>
+    <h2>What is not proved</h2>
+    <p>These are proofs about models: a thin elastic disk, a rigid arm, a planar rigid booster. They say nothing about fatigue, heat, slosh or a wrong material card. FEA and test stands still decide whether the model is right. The proof removes the other question, whether some case inside the model was missed.</p>
+  </section>
+  <p class="fine">Verified with <a href="https://github.com/alkahest-cas/alkahest">Alkahest</a> <span id="version"></span>. Results are computed ahead of time and replayed here. <a href="https://github.com/AregGevorgyan/formal-verification-for-physical">Source and certificates</a>. An independent demo.</p>
+</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
